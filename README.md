@@ -1,66 +1,44 @@
-# Simon Blurton — Frontend Developer (React / TypeScript)
+# Simon Blurton, Frontend Software Engineer
 
-Frontend Developer specialising in React and TypeScript with 4.5 years of commercial experience building scalable web applications, complex UI workflows, and data-heavy interfaces.
+I build React and TypeScript applications, and I have 4+ years of commercial experience with point-of-sale and payment workflows, internal operations consoles and CMS platforms. I was promoted to Senior Software Developer within six months of my first development role.
 
-Recently promoted to Senior Software Developer within six months at Connexin. Passionate about testing, architecture, and modern development practices including AI-assisted workflows.
+Before software I was a private chef on superyachts. That is why my main project is a rota app for restaurants.
 
----
+## Rota Ready
 
-## 🚀 Tech Stack
-- React
-- TypeScript
-- Node.js
-- Material UI (MUI)
-- GraphQL (Apollo Client)
-- Zustand / useReducer / Context API
-- Jest / Cypress / Playwright
-- REST APIs
-- Microservices architecture
+**Weekly staff rotas for UK bars and restaurants.** Owners build and publish the week, and staff confirm their shifts from a private link, with no app or login.
 
----
+[![Rota Ready's weekly rota for a kitchen, with each shift and the staff member's answer](https://raw.githubusercontent.com/sjblurton/rota-ready/main/docs/images/rota-grid.webp)](https://rota-ready.onrender.com)
 
-## 🧠 Currently Exploring
-- AI-assisted development workflows
-- Orchestrated AI / multi-agent coding
-- Advanced state management patterns
-- Complex data table architectures
+**[Live demo](https://rota-ready.onrender.com)** · **[Code](https://github.com/sjblurton/rota-ready)** · **[API docs](https://rota-ready.onrender.com/api/docs)**
 
----
+The demo runs on free hosting, so the first load can take about a minute.
 
-## 📌 Current Projects
+- **Full stack.** React 19, TypeScript, TanStack Query and Router, Tailwind CSS and shadcn/ui, with Express 5, Prisma and PostgreSQL behind it.
+- **Draft with AI.** Claude proposes shifts through a typed tool call. The server checks each one against six hard rules, such as availability, maximum hours and clashes, before it saves anything. No email address or phone number goes into the prompt. It is switched off on the live demo.
+- **Safe database changes.** Every migration is linted, and CI runs the deployed API's tests against new migrations before they ship.
+- **Tested for real.** API tests run against a real PostgreSQL database, and Playwright runs the main user journeys in a browser.
+- **AI-first, human-verified.** Agents write the code from small, specified tickets. I check every change in the browser, review it and merge it. That is 270 merged pull requests so far.
 
-### Staff Rota Application (In Progress)
-React + TypeScript scheduling application  
-Exploring orchestrated AI workflows and multi-agent tooling  
-Modern state management architecture  
+## Experience
 
-### CMS Website Builder (In Use)
-CMS-driven site builder for small business  
-AI-assisted development workflows  
-Designed as portfolio showcase  
+- **Retail Express**, Frontend Software Engineer, July 2026 to now. Moving the front end from Ruby on Rails to a React 19 and TypeScript monorepo.
+- **Optix**, Frontend Developer, 2024 to 2026. Point-of-sale and practice-management software for opticians, including card payments and NHS vouchers.
+- **Connexin**, Software Developer, then Senior Software Developer, 2022 to 2024. A component-driven CMS, billing systems and a testing culture built from a low base.
 
----
+## Tech
 
-## 🌍 About Me
-- 4.5 years commercial experience
-- Promoted to Senior Developer in 6 months
-- Built CMS, POS systems, and internal tooling
-- Volunteer with Sea Shepherd marine conservation missions
-- Visited 90+ countries
+- **Frontend:** React, TypeScript, Next.js, Tailwind CSS, shadcn/ui, Material UI, Chakra UI
+- **State, data and forms:** TanStack Query, TanStack Router, Zustand, Apollo GraphQL, React Hook Form, Zod
+- **Testing:** Vitest, Testing Library, Playwright, Cypress, Storybook
+- **Backend:** Node.js, Express, PostgreSQL, Prisma, Supabase, Claude API, GitHub Actions
 
----
+## Away from the keyboard
 
-## 📫 Contact
-- LinkedIn: https://linkedin.com/in/simon-blurton
-- GitHub: https://github.com/sjblurton
+I have been a rock climbing guide in Mexico, a divemaster in the Philippines, and a deckhand and chef on Sea Shepherd's marine conservation campaigns. I have visited more than 90 countries.
 
-Currently open to Frontend Developer (React / TypeScript) roles.
+## Contact
 
+[LinkedIn](https://linkedin.com/in/simon-blurton)
 
-<br />
-<img align="left" alt="Simon Blurton GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=sjblurton&show_icons=true&hide_border=true&theme=dark" />
-
-### Thank you for visiting my GitHub profile!
-
-[npm]: https://www.npmjs.com/~sjblurton
-
+<img alt="Simon Blurton's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sjblurton&show_icons=true&hide_border=true&theme=dark" />
