@@ -29,10 +29,16 @@ Recently promoted to Senior Software Developer within six months at Connexin. Pa
 
 ## 📌 Current Projects
 
-### Staff Rota Application (In Progress)
-React + TypeScript scheduling application  
-Exploring orchestrated AI workflows and multi-agent tooling  
-Modern state management architecture  
+### [Rota Ready](https://github.com/sjblurton/rota-ready) (Live, in active development)
+Weekly staff rotas for UK bars and restaurants, built by an ex-chef. Owners build and publish the week, and staff confirm their shifts from a private link.
+
+[![Rota Ready's weekly rota for a kitchen, with each shift and the staff member's answer](https://raw.githubusercontent.com/sjblurton/rota-ready/main/docs/images/rota-grid.webp)](https://rota-ready.onrender.com)
+
+- **Try it:** [rota-ready.onrender.com](https://rota-ready.onrender.com). It runs on free hosting, so the first load can take about a minute.
+- **Stack:** React, TypeScript, TanStack Query, Tailwind CSS, Express, Prisma and PostgreSQL.
+- **Draft with AI:** Claude proposes shifts one at a time, and code checks each one against the rota's rules before saving it. It is off on the live site.
+- **Testing:** API tests run against a real database, and Playwright tests run the main user journeys in a browser.
+- **How I build it:** AI agents write the code from small tickets. I check every change in the browser, review it and merge it.
 
 ### CMS Website Builder (In Use)
 CMS-driven site builder for small business  
