@@ -6,11 +6,11 @@ Before software I was a private chef on superyachts. That is why my main project
 
 ## Rota Ready
 
-**Weekly staff rotas for UK bars and restaurants.** Owners build and publish the week, and staff confirm their shifts from a private link, with no app or login.
+**Weekly staff rotas for UK pubs and restaurants.** Owners build and publish the week, and staff confirm their shifts from a private link, with no app or login.
 
-[![Rota Ready's weekly rota for a kitchen, with each shift and the staff member's answer](https://raw.githubusercontent.com/sjblurton/rota-ready/main/docs/images/rota-grid.webp)](https://rota-ready.onrender.com)
+[![Rota Ready's weekly rota for a kitchen, with each shift and the staff member's answer](https://raw.githubusercontent.com/sjblurton/rota-ready/main/docs/images/rota-grid.webp)](https://rotaready.dev)
 
-**[Live demo](https://rota-ready.onrender.com)** · **[Code](https://github.com/sjblurton/rota-ready)** · **[API docs](https://rota-ready.onrender.com/api/docs)**
+**[Live demo](https://rotaready.dev)** · **[How it's built](https://sjblurton.github.io/rota-ready/)** · **[Code](https://github.com/sjblurton/rota-ready)** · **[API docs](https://rotaready.dev/api/docs)**
 
 The demo runs on free hosting, so the first load can take about a minute.
 
@@ -18,7 +18,7 @@ The demo runs on free hosting, so the first load can take about a minute.
 - **Draft with AI.** Claude proposes shifts through a typed tool call. The server checks each one against six hard rules, such as availability, maximum hours and clashes, before it saves anything. No email address or phone number goes into the prompt. It is switched off on the live demo.
 - **Safe database changes.** Every migration is linted, and CI runs the deployed API's tests against new migrations before they ship.
 - **Tested for real.** API tests run against a real PostgreSQL database, and Playwright runs the main user journeys in a browser.
-- **AI-first, human-verified.** Agents write the code from small, specified tickets. I check every change in the browser, review it and merge it. That is 270 merged pull requests so far.
+- **AI-first, human-verified.** Agents write the code from small, specified tickets. I check every change in the browser, review it and merge it. That is nearly 700 merged pull requests so far. [How I work with AI agents](https://sjblurton.github.io/rota-ready/docs/how-its-built/how-i-work-with-ai-agents.html) says more.
 
 ## Experience
 
