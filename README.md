@@ -18,7 +18,7 @@ The demo runs on free hosting, so the first load can take about a minute.
 - **Draft with AI.** Claude proposes shifts through a typed tool call. The server checks each one against six hard rules, such as availability, maximum hours and clashes, before it saves anything. No email address or phone number goes into the prompt. It is switched off on the live demo.
 - **Safe database changes.** Every migration is linted, and CI runs the deployed API's tests against new migrations before they ship.
 - **Tested for real.** API tests run against a real PostgreSQL database, and Playwright runs the main user journeys in a browser.
-- **AI-first, human-verified.** Agents write the code from small, specified tickets. I check every change in the browser, review it and merge it. That is nearly 700 merged pull requests so far. [How I work with AI agents](https://sjblurton.github.io/rota-ready/docs/how-its-built/how-i-work-with-ai-agents.html) says more.
+- **AI-first, human-verified.** Agents write the code from small, specified tickets. I check every change in the browser, review it and merge it. [How I work with AI agents](https://sjblurton.github.io/rota-ready/docs/how-its-built/how-i-work-with-ai-agents.html) says more.
 
 ## Experience
 
