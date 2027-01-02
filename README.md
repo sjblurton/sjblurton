@@ -39,6 +39,4 @@ I have been a rock climbing guide in Mexico, a divemaster in the Philippines, an
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/simon-blurton)
-
-<img alt="Simon Blurton's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sjblurton&show_icons=true&hide_border=true&theme=dark" />
+<a href="https://linkedin.com/in/simon-blurton"><img src="images/linkedin.svg" alt="" width="20" height="20" align="top"> LinkedIn</a>
